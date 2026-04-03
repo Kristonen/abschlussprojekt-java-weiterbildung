@@ -1,0 +1,30 @@
+ShapesOfHell
+
+Ein kleines Bullethell-Game. Der Spieler spielt eine Form wo er auf einer Plattform von Gegner angegriffen wird. Diese
+muss er besiegen und ihre Gems einsammeln. Ab einer bestimmten höhe von Gems kann der Spieler ein Upgrade vollziehen.
+
+Upgrades können sein:
+
+Mehr Schaden
+Mehr Leben
+Bewegungsgeschwindigkeit
+Angriffsgeschwindigkeit (Feuerrate)
+Kugelgeschwindigkeit
+Lebensraub bei Tod
+Leben hinzufügen (neuer Versuch bei Tod)
+Gem-Magnet
+
+Durchbohrende Kugeln
+Multishot
+
+(vllt rechtsklick mit einem Angriff erweitert, nur wegen 2 Wochen zeit, keine ahnung ob es pass im scope)
+
+Dabei kommen immer weitere Gegner auch größere, stärkere und andere.
+
+Normaler Mob (rennt stumpf auf spieler zu)
+Großer Mob (genau wie normaler nur mit mehr Leben)
+davon vllt noch größere
+Schneller Mob (ist schneller, als normaler, vllt weniger oder mehr Leben)
+Fernkampf-Mob (schießt auf Spieler)
+Charge-Mob (rennt auf Spieler-Position und lädt sich wieder auf für den nächsten Charge)
+
